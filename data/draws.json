@@ -1,9 +1,9 @@
 {
   "game": "Cash Ball 225",
-  "generatedAt": "2026-12-18T13:07:15.808Z",
+  "generatedAt": "2026-12-19T12:36:51.187Z",
   "window": {
-    "start": "2021-12-18",
-    "end": "2026-12-17",
+    "start": "2021-12-19",
+    "end": "2026-12-18",
     "years": 5
   },
   "expectedDraws": 1826,
@@ -13,23 +13,22 @@
   ],
   "discrepancies": [],
   "invalidRows": [],
-  "payoutCoverage": 1029,
+  "payoutCoverage": 1031,
   "sources": [
     {
       "name": "Kentucky Lottery (official)",
       "url": "https://www.kylottery.com/apps/draw_games/pastwinning.html?game=13",
       "role": "Winning numbers for the most recent ~180 days",
-      "draws": 254
+      "draws": 255
     },
     {
       "name": "lottery.net archive",
       "url": "https://www.lottery.net/kentucky/cash-ball/numbers/<year>",
       "role": "Winning numbers older than the official 180-day window; per-draw winner counts",
-      "draws": 1571
+      "draws": 1570
     }
   ],
   "draws": [
-    {"date":"2021-12-18","whites":[10,18,24,35],"cashBall":14,"source":"lottery.net"},
     {"date":"2021-12-19","whites":[5,16,32,33],"cashBall":12,"source":"lottery.net"},
     {"date":"2021-12-20","whites":[14,15,26,27],"cashBall":14,"source":"lottery.net"},
     {"date":"2021-12-21","whites":[5,18,23,32],"cashBall":18,"source":"lottery.net"},
@@ -1853,6 +1852,7 @@
     {"date":"2026-12-14","whites":[8,20,23,26],"cashBall":9,"source":"kylottery.com","winners":[0,0,3,66,58,1368,435,658]},
     {"date":"2026-12-15","whites":[14,15,23,25],"cashBall":21,"source":"kylottery.com","winners":[0,2,2,60,53,1415,440,690]},
     {"date":"2026-12-16","whites":[6,7,18,25],"cashBall":14,"source":"kylottery.com","winners":[0,1,3,60,59,1594,398,623]},
-    {"date":"2026-12-17","whites":[17,18,19,30],"cashBall":14,"source":"kylottery.com"}
+    {"date":"2026-12-17","whites":[17,18,19,30],"cashBall":14,"source":"kylottery.com","winners":[0,0,6,62,40,1385,346,648]},
+    {"date":"2026-12-18","whites":[3,5,7,14],"cashBall":3,"source":"kylottery.com","winners":[0,6,2,117,76,2138,458,631]}
   ]
 }
