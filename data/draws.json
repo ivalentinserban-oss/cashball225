@@ -1,9 +1,9 @@
 {
   "game": "Cash Ball 225",
-  "generatedAt": "2026-12-26T13:31:07.349Z",
+  "generatedAt": "2026-12-27T13:44:59.385Z",
   "window": {
-    "start": "2021-12-26",
-    "end": "2026-12-25",
+    "start": "2021-12-27",
+    "end": "2026-12-26",
     "years": 5
   },
   "expectedDraws": 1826,
@@ -19,17 +19,16 @@
       "name": "Kentucky Lottery (official)",
       "url": "https://www.kylottery.com/apps/draw_games/pastwinning.html?game=13",
       "role": "Winning numbers for the most recent ~180 days",
-      "draws": 184
+      "draws": 185
     },
     {
       "name": "lottery.net archive",
       "url": "https://www.lottery.net/kentucky/cash-ball/numbers/<year>",
       "role": "Winning numbers older than the official 180-day window; per-draw winner counts",
-      "draws": 1641
+      "draws": 1640
     }
   ],
   "draws": [
-    {"date":"2021-12-26","whites":[4,9,16,25],"cashBall":24,"source":"lottery.net"},
     {"date":"2021-12-27","whites":[4,15,24,31],"cashBall":20,"source":"lottery.net"},
     {"date":"2021-12-28","whites":[2,4,6,34],"cashBall":9,"source":"lottery.net"},
     {"date":"2021-12-29","whites":[18,21,32,34],"cashBall":15,"source":"lottery.net"},
@@ -1853,6 +1852,7 @@
     {"date":"2026-12-22","whites":[4,6,16,27],"cashBall":14,"source":"kylottery.com","winners":[0,1,2,75,53,1568,342,595]},
     {"date":"2026-12-23","whites":[3,23,29,34],"cashBall":24,"source":"kylottery.com","winners":[0,0,0,50,64,1437,439,764]},
     {"date":"2026-12-24","whites":[4,10,11,14],"cashBall":20,"source":"kylottery.com","winners":[0,1,4,97,69,2004,450,706]},
-    {"date":"2026-12-25","whites":[2,7,11,19],"cashBall":17,"source":"kylottery.com","winners":[0,2,12,133,106,1640,335,569]}
+    {"date":"2026-12-25","whites":[2,7,11,19],"cashBall":17,"source":"kylottery.com","winners":[0,2,12,133,106,1640,335,569]},
+    {"date":"2026-12-26","whites":[4,12,20,23],"cashBall":20,"source":"kylottery.com"}
   ]
 }
