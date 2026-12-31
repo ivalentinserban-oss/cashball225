@@ -1,9 +1,9 @@
 {
   "game": "Cash Ball 225",
-  "generatedAt": "2026-12-30T14:35:20.025Z",
+  "generatedAt": "2026-12-31T14:46:39.687Z",
   "window": {
-    "start": "2021-12-30",
-    "end": "2026-12-29",
+    "start": "2021-12-31",
+    "end": "2026-12-30",
     "years": 5
   },
   "expectedDraws": 1826,
@@ -13,23 +13,22 @@
   ],
   "discrepancies": [],
   "invalidRows": [],
-  "payoutCoverage": 1042,
+  "payoutCoverage": 1043,
   "sources": [
     {
       "name": "Kentucky Lottery (official)",
       "url": "https://www.kylottery.com/apps/draw_games/pastwinning.html?game=13",
       "role": "Winning numbers for the most recent ~180 days",
-      "draws": 188
+      "draws": 189
     },
     {
       "name": "lottery.net archive",
       "url": "https://www.lottery.net/kentucky/cash-ball/numbers/<year>",
       "role": "Winning numbers older than the official 180-day window; per-draw winner counts",
-      "draws": 1637
+      "draws": 1636
     }
   ],
   "draws": [
-    {"date":"2021-12-30","whites":[6,16,25,34],"cashBall":19,"source":"lottery.net"},
     {"date":"2021-12-31","whites":[4,18,20,24],"cashBall":19,"source":"lottery.net"},
     {"date":"2022-01-01","whites":[3,11,15,35],"cashBall":15,"source":"lottery.net"},
     {"date":"2022-01-02","whites":[10,15,17,25],"cashBall":15,"source":"lottery.net"},
@@ -1853,6 +1852,7 @@
     {"date":"2026-12-26","whites":[4,12,20,23],"cashBall":20,"source":"kylottery.com","winners":[0,0,3,56,63,1740,395,696]},
     {"date":"2026-12-27","whites":[25,29,32,35],"cashBall":6,"source":"kylottery.com","winners":[0,0,1,55,53,1047,292,596]},
     {"date":"2026-12-28","whites":[8,9,16,31],"cashBall":23,"source":"kylottery.com","winners":[0,0,1,61,65,1463,388,751]},
-    {"date":"2026-12-29","whites":[14,18,22,30],"cashBall":16,"source":"kylottery.com","winners":[0,0,2,69,42,1468,352,598]}
+    {"date":"2026-12-29","whites":[14,18,22,30],"cashBall":16,"source":"kylottery.com","winners":[0,0,2,69,42,1468,352,598]},
+    {"date":"2026-12-30","whites":[5,13,30,32],"cashBall":17,"source":"kylottery.com","winners":[0,0,3,64,62,1487,379,792]}
   ]
 }
